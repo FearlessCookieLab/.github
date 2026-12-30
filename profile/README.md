@@ -6,7 +6,7 @@ Open research by a clinical psychologist who builds AI: psychology knowledge, LL
 
 | Project | What it is | Link |
 |---|---|---|
-| **Polyabyss** | A council of ten psychology schools: an interactive knowledge universe built on more than 4,000 psychology books (demo: 20 books, 10 schools, 232 bridges), RU · EN · AR | [demo map](https://fearlesscookielab.github.io/polyabyss/?lang=en) · [repo](https://github.com/FearlessCookieLab/polyabyss) · [Zenodo DOI 10.5281/zenodo.25741084](https://doi.org/10.5281/zenodo.25741084) · [Hugging Face](https://huggingface.co/spaces/FearlessCookie/polyabyss) |
+| **Polyabyss** | A synthetic brain of psychology: a knowledge base for companies, built on more than 4,000 psychology books and live research, growing every night (access by key). Public demo map: RU · EN · AR | [demo map](https://fearlesscookielab.github.io/polyabyss/?lang=en) · [repo](https://github.com/FearlessCookieLab/polyabyss) · [Zenodo DOI 10.5281/zenodo.25741084](https://doi.org/10.5281/zenodo.25741084) · [Hugging Face](https://huggingface.co/spaces/FearlessCookie/polyabyss) |
 | **Human Dilemma Test** | How AI chatbots act in human dilemmas: blind evaluation of ChatGPT, Claude, GigaChat and Alice by a clinical psychologist | [repo](https://github.com/FearlessCookieLab/ai-human-dilemmas) · [dataset on Hugging Face](https://huggingface.co/datasets/FearlessCookie/human-dilemma-test) |
 
 **Products in production**
